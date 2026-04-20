@@ -1,0 +1,38 @@
+[
+    {
+        "merged": "com.example.mediapicker.app-merged_res-4:/drawable_ic_play.xml.flat",
+        "source": "com.example.mediapicker.app-main-6:/drawable/ic_play.xml"
+    },
+    {
+        "merged": "com.example.mediapicker.app-merged_res-4:/layout_activity_preview.xml.flat",
+        "source": "com.example.mediapicker.app-main-6:/layout/activity_preview.xml"
+    },
+    {
+        "merged": "com.example.mediapicker.app-merged_res-4:/layout_item_preview_video.xml.flat",
+        "source": "com.example.mediapicker.app-main-6:/layout/item_preview_video.xml"
+    },
+    {
+        "merged": "com.example.mediapicker.app-merged_res-4:/layout_item_media.xml.flat",
+        "source": "com.example.mediapicker.app-main-6:/layout/item_media.xml"
+    },
+    {
+        "merged": "com.example.mediapicker.app-merged_res-4:/layout_item_preview_image.xml.flat",
+        "source": "com.example.mediapicker.app-main-6:/layout/item_preview_image.xml"
+    },
+    {
+        "merged": "com.example.mediapicker.app-merged_res-4:/drawable_bg_media_placeholder.xml.flat",
+        "source": "com.example.mediapicker.app-main-6:/drawable/bg_media_placeholder.xml"
+    },
+    {
+        "merged": "com.example.mediapicker.app-merged_res-4:/drawable_ic_check_circle.xml.flat",
+        "source": "com.example.mediapicker.app-main-6:/drawable/ic_check_circle.xml"
+    },
+    {
+        "merged": "com.example.mediapicker.app-merged_res-4:/layout_activity_media_picker.xml.flat",
+        "source": "com.example.mediapicker.app-main-6:/layout/activity_media_picker.xml"
+    },
+    {
+        "merged": "com.example.mediapicker.app-merged_res-4:/drawable_ic_back.xml.flat",
+        "source": "com.example.mediapicker.app-main-6:/drawable/ic_back.xml"
+    }
+]
